@@ -1,0 +1,4 @@
+customtkinter
+PyPDF2
+reportlab
+requests
