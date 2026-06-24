@@ -69,7 +69,7 @@ OpenRouter API anahtarının tutulduğu dosya. Uygulama başlangıçta bu dosyay
 
 **1. Repoyu klonla:**
 ```bash
-git clone https://github.com/kullanici-adi/cv-analyzer.git
+git clone https://github.com/denzworks/cv-analyzer.git
 cd cv-analyzer
 ```
 
